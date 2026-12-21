@@ -1,4 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
+// Part of the PiliPlus VR adaptation of the P5M-derived tone mapper.
+// Added in the public PiliPlus VR source by 2026-11-26; attribution recorded
+// 2026-12-21. No same-name file in the upstream reference; see UPSTREAM.md.
 //
 // Zero-copy AI depth source for ZipDepth synthetic 3D (MoonlightXR-aligned).
 //

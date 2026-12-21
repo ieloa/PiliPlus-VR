@@ -52,6 +52,6 @@ adb install -r --no-incremental PiliPlus_VR_rebuilt.apk
 
 ## 5. 开源协议与声明
 
-- **开源协议**：本项目沿用与上游 PiliPlus 一致的 **[GNU General Public License v3.0 (GPL-3.0)](LICENSE)** 协议开源。你可在遵守 GPL-3.0 条款的前提下自由使用、修改与分发本源码；任何基于本项目的修改或衍生版本均需保留版权声明、注明修改记录并以 GPL-3.0 开源。本软件按“现状”提供，不附带任何明示或默示担保。
-- **上游致敬与修改说明**：本项目（PiliPlus VR）基于 [bggRGjQaUbCoE/PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) 修改开发（于 2026 年 11 月新增 Meta Quest 3 OpenXR VR 渲染层、AI 3D 实时深度、OpenXR 弹幕同步及手势追踪等功能），同时致敬上游项目 [orz12/PiliPalaX](https://github.com/orz12/PiliPalaX) 与原作者 [guozhigq/pilipala](https://github.com/guozhigq/pilipala)。
+- **开源协议**：PiliPlus 应用部分沿用上游的 **[GNU GPL v3.0](LICENSE)**。原生 OpenXR 渲染器基于 [P5M](https://github.com/beecrepaldi-afk/P5M) 修改；其 `native/` 中标有 `SPDX-License-Identifier: AGPL-3.0-only` 的文件继续适用 **[GNU AGPL v3.0 only](LICENSES/P5M-AGPL-3.0-only.txt)**，原有版权、许可证和附加许可声明予以保留。GPLv3 第 13 条允许与 AGPLv3 代码结合，但不会把 AGPL 部分改许可为 GPL。分发组合程序时，请遵守两者适用的条款，包括对应源码、许可证和修改声明义务。本软件按“现状”提供，不附带任何明示或默示担保。
+- **上游致敬与修改说明**：本项目基于 [bggRGjQaUbCoE/PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) 修改开发，同时致敬 [orz12/PiliPalaX](https://github.com/orz12/PiliPalaX) 与 [guozhigq/pilipala](https://github.com/guozhigq/pilipala)。Quest 3 原生 OpenXR 渲染器基于 **[P5M（beecrepaldi-afk）](https://github.com/beecrepaldi-afk/P5M)** 的工作，感谢 P5M 作者及贡献者。2026 年 11 月，PiliPlus VR 在这一基础上进行 Quest 视频播放、AI 3D 深度、弹幕同步和手势追踪等集成与修改。上游参考版本、逐文件比对和修改记录见 [native/UPSTREAM.md](native/UPSTREAM.md)。
 - **免责声明**：本项目仅用于个人兴趣、学习与技术研究，不提供任何破解或侵权内容，与 Bilibili 官方及原版 PiliPlus 作者无直接隶属关系；请遵守相关平台服务条款与法律法规。
