@@ -1,3 +1,6 @@
+# Adapted from P5M (https://github.com/beecrepaldi-afk/P5M).
+# PiliPlus VR build changes present by 2026-11-26; attribution added 2026-12-21.
+# See UPSTREAM.md for the upstream comparison reference.
 cmake_minimum_required(VERSION 3.22)
 project(p5m)
 

@@ -1,4 +1,8 @@
 // SPDX-License-Identifier: AGPL-3.0-only
+// Derived from P5M (https://github.com/beecrepaldi-afk/P5M).
+// Modified by PiliPlus VR contributors; changes present in the initial public
+// revision dated 2026-11-26. Source attribution added 2026-12-21.
+// Upstream reference: v0.3.0-beta (dev.245); see UPSTREAM.md for details.
 #ifndef P5M_SPATIALIZER_H
 #define P5M_SPATIALIZER_H
 
